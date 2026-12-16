@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>伃涵｜富邦人壽業務主任</title>
+<meta name="description" content="伃涵，富邦人壽業務主任，年資7年。專攻房產活化、財務活化、醫療保障、車禍調解、法律專業。">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 32px 18px;
+    font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+    background:
+      radial-gradient(900px 500px at 15% 0%, rgba(20,184,166,.28), transparent 60%),
+      radial-gradient(800px 500px at 90% 100%, rgba(245,197,66,.22), transparent 60%),
+      linear-gradient(145deg, #071a2e 0%, #0b2a45 55%, #0e3a4d 100%);
+    color: #10233a;
+  }
+  .card {
+    width: min(880px, 100%);
+    overflow: hidden;
+    border-radius: 32px;
+    background: rgba(255,255,255,.97);
+    box-shadow: 0 32px 80px rgba(0,0,0,.38);
+  }
+  .hero {
+    position: relative;
+    padding: 56px 56px 44px;
+    color: #fff;
+    background: linear-gradient(120deg, #0a2e4f, #0d5c63 68%, #12808a);
+  }
+  .hero::after {
+    content: "";
+    position: absolute;
+    width: 340px; height: 340px;
+    right: -120px; top: -150px;
+    border-radius: 50%;
+    border: 54px solid rgba(245,197,66,.18);
+  }
+  .eyebrow { letter-spacing: .28em; font-size: 13px; font-weight: 700; color: #f5c542; }
+  h1 { margin-top: 16px; font-size: clamp(52px, 9vw, 84px); line-height: 1.05; letter-spacing: .06em; }
+  .role { margin-top: 14px; font-size: clamp(20px, 3.4vw, 30px); font-weight: 700; }
+  .years {
+    display: inline-flex; margin-top: 26px; padding: 9px 18px;
+    border: 1px solid rgba(255,255,255,.45); border-radius: 999px;
+    background: rgba(255,255,255,.12); font-weight: 700;
+  }
+  .body { padding: 42px 56px 52px; }
+  .intro { font-size: 19px; line-height: 1.9; color: #40566d; }
+  h2 { margin: 36px 0 18px; font-size: 22px; letter-spacing: .08em; }
+  h2::before { content: ""; display: inline-block; width: 28px; height: 4px; margin-right: 12px; vertical-align: middle; border-radius: 99px; background: #f5c542; }
+  .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; list-style: none; }
+  .skills li {
+    padding: 20px 22px; border-radius: 18px; font-size: 19px; font-weight: 800;
+    background: #eef7f7; border: 1px solid #d7ecec;
+  }
+  .skills span { display: block; margin-top: 6px; font-size: 14px; font-weight: 500; line-height: 1.6; color: #63798d; }
+  footer { margin-top: 38px; padding-top: 24px; border-top: 1px solid #e5edf3; color: #7a8da0; line-height: 1.8; }
+  @media (max-width: 620px) {
+    .hero, .body { padding-left: 28px; padding-right: 28px; }
+  }
+</style>
+</head>
+<body>
+  <main class="card">
+    <section class="hero">
+      <p class="eyebrow">PROFESSIONAL PROFILE</p>
+      <h1>伃涵</h1>
+      <p class="role">富邦人壽業務主任</p>
+      <p class="years">年資 7 年</p>
+    </section>
+    <section class="body">
+      <p class="intro">我是伃涵，富邦人壽業務主任，年資 7 年。以專業與溫度，陪伴客戶做好資產、保障與風險規劃，讓每一個重要決定都更安心。</p>
+      <h2>專業領域</h2>
+      <ul class="skills">
+        <li>房產活化<span>讓不動產發揮更大的財務價值</span></li>
+        <li>財務活化<span>靈活運用資產，打造穩健現金流</span></li>
+        <li>醫療保障<span>依人生階段規劃完整醫療防護</span></li>
+        <li>車禍調解<span>協助釐清權益，妥善處理爭議</span></li>
+        <li>法律專業<span>以法律觀點守護客戶權益</span></li>
+      </ul>
+      <footer>伃涵｜富邦人壽業務主任<br>房產活化・財務活化・醫療保障・車禍調解・法律專業</footer>
+    </section>
+  </main>
+</body>
+</html>
